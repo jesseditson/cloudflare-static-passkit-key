@@ -1,0 +1,25 @@
+{
+	"formatVersion": 1,
+	"passTypeIdentifier": "pass.com.jesseditson.wallet",
+	"serialNumber": "STATIC-ID-PLACEHOLDER",
+	"teamIdentifier": "jesseditson",
+	"organizationName": "Lizard Lounge",
+	"description": "Mailbox Key",
+	"logoText": "Lizard Lounge",
+	"foregroundColor": "rgb(163, 11, 55)",
+	"backgroundColor": "rgb(187, 182, 223)",
+	"generic": {
+		"primaryFields": [
+			{
+				"key": "id",
+				"label": "Static ID",
+				"value": "STATIC-ID-PLACEHOLDER"
+			}
+		]
+	},
+	"barcode": {
+		"format": "PKBarcodeFormatQR",
+		"message": "STATIC-ID-PLACEHOLDER",
+		"messageEncoding": "iso-8859-1"
+	}
+}
