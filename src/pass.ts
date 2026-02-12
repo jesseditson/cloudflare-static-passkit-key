@@ -6,10 +6,9 @@ export type RequiredEnv = {
 	WWDR_PEM: string;
 	SIGNER_CERT_PEM: string;
 	SIGNER_KEY_PEM: string;
-	ICON_PNG: string;
 };
 
-export function createPass(staticId: string, env: RequiredEnv): PKPass {
+export function createPass(staticId: string, env: RequiredEnv, ICON_B64: string): PKPass {
 	const pass = new PKPass(
 		{
 			'pass.json': Buffer.from(
@@ -32,7 +31,7 @@ export function createPass(staticId: string, env: RequiredEnv): PKPass {
 				}),
 				'utf8',
 			),
-			'icon.png': Buffer.from(env.ICON_PNG, 'base64'),
+			'icon.png': Buffer.from(ICON_B64, 'base64'),
 			// add other images here similarly
 		},
 		{

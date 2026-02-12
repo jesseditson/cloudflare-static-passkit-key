@@ -11,3 +11,5 @@ rm .dev.vars
 echo "WWDR_PEM=$(base64 -i certs/wwdr.pem)" >> .dev.vars
 echo "SIGNER_CERT_PEM=$(base64 -i certs/signerCert.pem)" >> .dev.vars
 echo "SIGNER_KEY_PEM=$(base64 -i certs/signerKey.pem)" >> .dev.vars
+
+npx wrangler types
