@@ -22,4 +22,8 @@ Log in to Apple Developer and [create a new certificate](https://developer.apple
 
 Before you deploy the first time, you'll need to follow the certificate setup steps. You can then run `./write-secrets.sh` to overwrite the current worker secrets with the ones generated from your certificates in `certs`.
 
+You'll then need to also update wrangler.toml `TEAM_ID` and `PASS_TYPE_ID` vars so they match the keys you've just generated from.
+- `TEAM_ID` is your apple developer team ID, available under your name.
+- `PASS_TYPE_ID` is the identifier of the Wallet Pass you used to create the Pass Type ID above.
+
 To deploy the app, run `npx wrangler deploy`.

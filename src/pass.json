@@ -1,8 +1,8 @@
 {
 	"formatVersion": 1,
-	"passTypeIdentifier": "pass.com.jesseditson.wallet",
+	"passTypeIdentifier": "PASS-TYPE-ID-PLACEHOLDER",
 	"serialNumber": "STATIC-ID-PLACEHOLDER",
-	"teamIdentifier": "jesseditson",
+	"teamIdentifier": "TEAM-ID-PLACEHOLDER",
 	"organizationName": "Lizard Lounge",
 	"description": "Mailbox Key",
 	"logoText": "Lizard Lounge",

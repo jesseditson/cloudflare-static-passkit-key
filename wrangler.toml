@@ -7,3 +7,7 @@ compatibility_flags = ["nodejs_compat"]
 
 [observability]
 enabled = true
+
+[vars]
+TEAM_ID="9E22QU7D5A"
+PASS_TYPE_ID="pass.com.jesseditson.wallet"

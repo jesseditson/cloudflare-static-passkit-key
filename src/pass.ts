@@ -6,6 +6,8 @@ export type RequiredEnv = {
 	WWDR_PEM: string;
 	SIGNER_CERT_PEM: string;
 	SIGNER_KEY_PEM: string;
+	TEAM_ID: string;
+	PASS_TYPE_ID: string;
 };
 
 export function createPass(staticId: string, env: RequiredEnv, ICON_B64: string): PKPass {
@@ -14,6 +16,8 @@ export function createPass(staticId: string, env: RequiredEnv, ICON_B64: string)
 			'pass.json': Buffer.from(
 				JSON.stringify({
 					...modelPassJson,
+					passTypeIdentifier: env.PASS_TYPE_ID,
+					teamIdentifier: env.TEAM_ID,
 					serialNumber: staticId,
 					generic: {
 						...modelPassJson.generic,

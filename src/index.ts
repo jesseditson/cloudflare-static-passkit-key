@@ -5,6 +5,7 @@ export default {
 	async fetch(request: Request, env: Env): Promise<Response> {
 		const url = new URL(request.url);
 		const staticId = url.searchParams.get('id');
+		const name = url.searchParams.get('name') || 'passkey';
 		if (staticId) {
 			const pass = createPass(staticId, env, ICON_B64);
 
@@ -12,7 +13,7 @@ export default {
 				status: 200,
 				headers: {
 					'Content-Type': 'application/vnd.apple.pkpass',
-					'Content-Disposition': `attachment; filename="${staticId}.pkpass"`,
+					'Content-Disposition': `attachment; filename="${name}.pkpass"`,
 				},
 			});
 		}
